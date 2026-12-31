@@ -105,7 +105,7 @@ take the next free slot.
 | | | 30 | hand-colours (`hands.colours`) |
 | | | 31 | death-row-sector-orders |
 | | | 32 | callout-headcount |
-| | | 33 | tweak-callout-headcount |
+| | | 33 | reserved (a withdrawn tweak) |
 
 ## Antivirus
 
