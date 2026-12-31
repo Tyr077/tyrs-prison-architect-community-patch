@@ -33,18 +33,18 @@ If Steam or GOG Galaxy verifies or repairs the game files, run the patcher again
 
 ## Checksums (SHA-256)
 
-- `TyrsPAPatch.exe`: `cc38a657c715290ab2d9d53594600f680a2e3920effee80c45356491d27ab4de`
+- `TyrsPAPatch.exe`: `32bbd158c5bbf7eb2cb8ac4306ef3703f8096b4a15b966ec8d6e00c9266cb02a`
 
 Steam `Prison Architect64.exe`:
 
 - Original: `cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9`
-- With the twenty-five core fixes (the default, and `--fixes-only`): `e1720a84bb460514f0a3cf6dd0564205c87bc04a22dca2c930c50cd4ff6c9c8c`
-- With the core fixes and all five tweaks: `8863385c129c6be67cf5f0586ee8b22b4c1a186776d491231cf055fdce7a38f7`
-- With everything, including the three experimental modding extensions: `ea8a4331d5bce3e36045a0be59cdfa4185b1da9a5d849f812cb6cd6b6c936096`
+- With the twenty-five core fixes (the default, and `--fixes-only`): `55b60a7812cc842fb17df5f1dcefeac6f11aa9e97f52b2dd970b719934d301b1`
+- With the core fixes and all five tweaks: `02748016bf8992b1656ca70fbbf57ffa97c75f731f5e94342bb9d76c3a9bc040`
+- With everything, including the three experimental modding extensions: `048ed8436989fd33e1cf9c1ec830ca7032c7140ffcad29e54153cca079074e9d`
 
 GOG `Prison Architect64.exe`:
 
 - Original: `05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0`
-- With the twenty-five core fixes (the default, and `--fixes-only`): `ac48bb3d24cb93648987d37540bd1aa35f21dad57602c1adf7154101318c58e4`
-- With the core fixes and all five tweaks: `d593aad43a9ebe3cd6705fdf19e003fa93db8caf038bd18e470a2d982ea89c0b`
-- With everything, including the three experimental modding extensions: `957188dd726ba3304547838693621e38a48c6e20f2bfda1ca8cbdf7326a851ac`
+- With the twenty-five core fixes (the default, and `--fixes-only`): `00c8013585072fd429e9c060de46f6bf6c7a06768ff767ba7faf10584b85cf36`
+- With the core fixes and all five tweaks: `ff63ea88d62560daebf86d75dfed2d3649c86aae3b21c8ec8a0a46a93a774b52`
+- With everything, including the three experimental modding extensions: `1dad8065582be270b083b3db1fb7392fa7e206007073e8ee09a21f060999f5c1`
