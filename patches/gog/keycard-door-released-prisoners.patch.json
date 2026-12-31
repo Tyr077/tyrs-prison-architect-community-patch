@@ -1,0 +1,24 @@
+{
+    "id": "keycard-door-released-prisoners",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1405F8DDE",
+            "offset": 6259166,
+            "expect": "40F6C704",
+            "replace": "40F6C784",
+            "note": "CanEnterCell: revoked keycard door also admits released/escorted prisoners (flag bit 7) to the needs-a-guard path",
+            "steam_va": "0x14061BD6E"
+        },
+        {
+            "va": "0x140E4C290",
+            "offset": 14174352,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C6B6579636172642D646F6F722D72656C65617365642D707269736F6E6572733D6669787C",
+            "note": "TyrsPatch registry slot 11: |keycard-door-released-prisoners=fix|",
+            "steam_va": "0x140E8B290"
+        }
+    ]
+}

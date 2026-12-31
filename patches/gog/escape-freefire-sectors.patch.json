@@ -1,0 +1,48 @@
+{
+    "id": "escape-freefire-sectors",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A7F0",
+            "offset": 14167536,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "488B05C901EDFF488B8878010000C681144600000180B915470000007427C781D644000001010101C781DA44000001010101C781DE4400000101010166C781E24400000101E9F78A6EFF",
+            "note": "Escape Mode warden Freefire order: also set Freefire in every sector",
+            "steam_va": "0x140E897F0"
+        },
+        {
+            "va": "0x14053331C",
+            "offset": 5449500,
+            "expect": "488B059D767E00",
+            "replace": "E9CF7491009090",
+            "note": "EscapeMode kill handler: Freefire order routed through the stub",
+            "steam_va": "0x14055634C"
+        },
+        {
+            "va": "0x140E4A840",
+            "offset": 14167616,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "4088A91446000080B915470000007427C781D644000000000000C781DA44000000000000C781DE4400000000000066C781E24400000000E9B2586EFF",
+            "note": "Escape Mode Freefire timer expired: also clear Freefire in every sector",
+            "steam_va": "0x140E89840"
+        },
+        {
+            "va": "0x140530127",
+            "offset": 5436711,
+            "expect": "4088A914460000",
+            "replace": "E914A791009090",
+            "note": "EscapeMode update: Freefire expiry routed through the stub",
+            "steam_va": "0x140553157"
+        },
+        {
+            "va": "0x140E4C140",
+            "offset": 14174016,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C6573636170652D66726565666972652D736563746F72733D6669787C",
+            "note": "TyrsPatch registry slot 4: |escape-freefire-sectors=fix|",
+            "steam_va": "0x140E8B140"
+        }
+    ]
+}

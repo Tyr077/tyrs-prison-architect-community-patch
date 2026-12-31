@@ -287,7 +287,7 @@ namespace PAPatcher
             txtPath.Text = path ?? "";
             if (path == null || !File.Exists(path))
             {
-                SetStatus("Game not found", Color.DarkRed, "Could not find " + GameLocator.ExeName + " in your Steam library. Use Browse… to point at it.");
+                SetStatus("Game not found", Color.DarkRed, "Could not find " + GameLocator.ExeName + " in your Steam library or GOG install. Use Browse… to point at it.");
                 ResolveChoices(); UpdateLabels(); UpdateButtons(); return;
             }
             try { fileBytes = File.ReadAllBytes(path); }
@@ -298,7 +298,7 @@ namespace PAPatcher
             {
                 fileBytes = null;
                 SetStatus("Unsupported game build", Color.DarkRed,
-                    "This patcher was made for the Steam Sunset Update build and this file does not match it. " +
+                    "This patcher was made for the Steam and GOG Sunset Update builds and this file does not match it. " +
                     "Nothing will be changed. If you think it should work, send the file hash (Copy file hash) to the project so the build can be checked.");
                 ResolveChoices(); UpdateLabels(); UpdateButtons(); return;
             }
@@ -308,7 +308,7 @@ namespace PAPatcher
             int patched = required.Count(f => PatchEngine.GetState(fileBytes, f).IsApplied());
             int others = Installed().Count - patched;
             string note = CountNote(Category.Additional, "additional fix(es)") + CountNote(Category.ModApi, "modding extension(s)") + CountNote(Category.Tweak, "optional tweak(s)");
-            if (patched == required.Count) SetStatus("Patched", Color.DarkGreen, "All " + required.Count + " core fix(es) are installed." + note + " If Steam ever verifies game files it will undo this; just come back and click Apply again.");
+            if (patched == required.Count) SetStatus("Patched", Color.DarkGreen, "All " + required.Count + " core fix(es) are installed." + note + " If Steam or GOG ever verifies the game files it will undo this; just come back and click Apply again.");
             else if (patched == 0 && others == 0) SetStatus("Not patched", Color.DarkOrange, "Original game file. Tick what you want and click Apply selection. A backup is kept next to the game file.");
             else SetStatus("Partially patched", Color.DarkOrange, patched + " of " + required.Count + " core fixes installed." + note);
             UpdateLabels();

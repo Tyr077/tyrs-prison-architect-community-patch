@@ -7,8 +7,8 @@ This project does not contain or distribute the game. The patcher only edits the
 `Prison Architect64.exe` you already own, keeps a backup, and can put everything
 back.
 
-Works with the Steam "Sunset Update" build, which is the final version of the
-game. Other builds (GOG, Epic, older versions) are detected and refused; see
+Works with the Steam and GOG "Sunset Update" builds, which are the final version
+of the game. Other builds (Epic, older versions) are detected and refused; see
 "Unsupported build" below.
 
 ## Download
@@ -33,14 +33,15 @@ may be behind them; each release says what is in it.
 
 1. Download `TyrsPAPatch.exe` from the latest release.
 2. Close Prison Architect.
-3. Run `TyrsPAPatch.exe`. It finds the game in your Steam library, shows which
+3. Run `TyrsPAPatch.exe`. It finds the game in your Steam library or
+   GOG install (**Browse…** picks another copy), shows which
    fixes are installed, and has an **Apply selection** button. That is it.
 
 Windows SmartScreen will warn the first time because the file is not
 code-signed. Click **More info**, then **Run anyway**. Each release lists the
 SHA256 of the download so you can check it.
 
-If Steam ever runs "Verify integrity of game files", it restores the original
+If Steam or GOG Galaxy ever verifies or repairs the game files, it restores the original
 executable. Just run the patcher again and click Apply.
 
 The patcher groups everything into **Core fixes**, **Additional fixes** and
@@ -221,6 +222,8 @@ what happens instead.
   may also carry `superseded`, the bytes earlier releases wrote at that site, so
   a game file patched by an older version is recognised and rewritten instead of
   being rejected as an unknown build.
+- `patches/gog/*.patch.json` are the same patches for the GOG executable. The
+  patcher picks the set that matches your game file.
 - A patch marked `withdrawn` is never offered or installed, and the patcher
   removes it from any game file an earlier release left it in.
 - A patch marked `experimental` is a modding extension that is off by default.

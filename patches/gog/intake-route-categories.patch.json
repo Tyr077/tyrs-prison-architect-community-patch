@@ -1,0 +1,56 @@
+{
+    "id": "intake-route-categories",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A018",
+            "offset": 14165528,
+            "expect": "CCCCCCCCCCCCCCCC",
+            "replace": "0000000000000000",
+            "note": "accepted-category pointer for the current filtered draw (0 = none)",
+            "steam_va": "0x140E89018"
+        },
+        {
+            "va": "0x140E4A410",
+            "offset": 14166544,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "4C8B0D01FCFFFF4D85C97448458B93A40200004585D27E3C498B939802000033C033C9833C11087508C744111800000000837C1114007411448B04114183F808770743803C01007522FFC04883C11C413BC27CCF4532C033C0413983A40200000F8EF67F7FFFE9A27F7FFF4532C0E99D7F7FFF",
+            "note": "queue scan: prefer the first queued category the current stop accepts",
+            "steam_va": "0x140E89410"
+        },
+        {
+            "va": "0x140E4A4A0",
+            "offset": 14166688,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "488B074889056EFBFFFF4883EC28E80D7F7FFF4883C42848C70556FBFFFF00000000C3",
+            "note": "spawn wrapper: publish the stop's accepted set around the queue draw",
+            "steam_va": "0x140E894A0"
+        },
+        {
+            "va": "0x140642412",
+            "offset": 6559762,
+            "expect": "8BC6413983A40200007E4F",
+            "replace": "E9F97F8000909090909090",
+            "note": "queue draw: scan for an accepted category before the original search",
+            "steam_va": "0x1406653C2"
+        },
+        {
+            "va": "0x1405E5B01",
+            "offset": 6180609,
+            "expect": "E8BAC80500",
+            "replace": "E89A498600",
+            "note": "filtered spawner: draw through the wrapper",
+            "steam_va": "0x140608A91"
+        },
+        {
+            "va": "0x140E4C230",
+            "offset": 14174256,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C696E74616B652D726F7574652D63617465676F726965733D6669787C",
+            "note": "TyrsPatch registry slot 9: |intake-route-categories=fix|",
+            "steam_va": "0x140E8B230"
+        }
+    ]
+}

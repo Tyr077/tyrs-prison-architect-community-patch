@@ -1,0 +1,40 @@
+{
+    "id": "tweak-staff-death-morale-decay",
+    "version": "1.1.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A000",
+            "offset": 14165504,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "00000000000000000000000000809640",
+            "note": "data: lastDay int32 = 0, forgiven int32 = 0, double 1440.0 (minutes per day)",
+            "steam_va": "0x140E89000"
+        },
+        {
+            "va": "0x140E4A100",
+            "offset": 14165760,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "8B8298270000448B0DF7FEFFFF443BC87E0A4533C944890DE8FEFFFFF20F108280000000F20F5E05DCFEFFFFF2440F2CC041FFC8443B05C5FEFFFF458D4001448905BAFEFFFF750F443BC87D0A41FFC144890DADFEFFFF412BC1F30F2AC0F30F5CD8E98B168DFF",
+            "note": "stub: subtract (deaths - forgiven) from morale; forgiven grows by one per consecutive in-game day, capped at deaths",
+            "steam_va": "0x140E89100"
+        },
+        {
+            "va": "0x14071B7E3",
+            "offset": 7449571,
+            "expect": "660F6E82982700000F5BC0F30F5CD8",
+            "replace": "E918E972000F1F8400000000006690",
+            "note": "UpdateStaffMorale: jump to the decay stub instead of subtracting the raw death count",
+            "steam_va": "0x14073E633"
+        },
+        {
+            "va": "0x140E4C530",
+            "offset": 14175024,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D73746166662D64656174682D6D6F72616C652D64656361793D747765616B7C",
+            "note": "TyrsPatch registry slot 25: |tweak-staff-death-morale-decay=tweak|",
+            "steam_va": "0x140E8B530"
+        }
+    ]
+}

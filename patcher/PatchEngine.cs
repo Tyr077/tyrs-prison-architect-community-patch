@@ -56,6 +56,9 @@ namespace PAPatcher
         [DataMember] public bool experimental;
         // Ids of patches that must be applied first (their edits may live inside a base patch's section).
         [DataMember] public List<string> requires;
+        // The same patch for other store builds of the game (patches/gog): only the addresses and bytes differ.
+        // PatchEngine.IsSupportedBuild puts the matching build's edits in place.
+        public List<PatchDoc> builds;
         public bool HasRequires => requires != null && requires.Count > 0;
 
         public string DisplayName => string.IsNullOrEmpty(version) ? name : name + " v" + version;
@@ -152,14 +155,25 @@ namespace PAPatcher
     public static class PatchEngine
     {
         public const string BackupSuffix = ".orig";
+        const string GogPrefix = "gog.";
 
         public static List<PatchDoc> LoadEmbedded()
         {
             var asm = typeof(PatchEngine).Assembly;
             var docs = new List<PatchDoc>();
-            foreach (var res in asm.GetManifestResourceNames().Where(n => n.EndsWith(".patch.json", StringComparison.OrdinalIgnoreCase)).OrderBy(n => n))
+            var names = asm.GetManifestResourceNames().Where(n => n.EndsWith(".patch.json", StringComparison.OrdinalIgnoreCase)).OrderBy(n => n).ToList();
+            foreach (var res in names.Where(n => !n.StartsWith(GogPrefix)))
                 using (var s = asm.GetManifestResourceStream(res))
                     docs.Add(Parse(s));
+            foreach (var d in docs) d.builds = new List<PatchDoc> { new PatchDoc { id = d.id, version = d.version, game_build = d.game_build, sha256_original = d.sha256_original, edits = d.edits } };
+            foreach (var res in names.Where(n => n.StartsWith(GogPrefix)))
+                using (var s = asm.GetManifestResourceStream(res))
+                {
+                    var g = Parse(s); var d = docs.FirstOrDefault(x => x.id == g.id);
+                    if (d == null || d.version != g.version) throw new InvalidDataException("GOG version of '" + g.id + "' is out of date");
+                    d.builds.Add(g);
+                }
+            if (docs.Any(d => d.builds.Count != docs[0].builds.Count)) throw new InvalidDataException("a patch has no GOG version");
             return docs;
         }
 
@@ -246,11 +260,32 @@ namespace PAPatcher
         /// True if this file is the build the patches were made for, in any patched/unpatched combination.
         /// Every fix must be cleanly patched (by this or an older release) or unpatched, and reverting the patched ones must give back
         /// a file whose whole-file hash is the known original. A different build that merely matches at
-        /// the hook sites is rejected.
+        /// the hook sites is rejected. Tries each known build (Steam, GOG) and leaves the patches set to the one
+        /// that matched, or to Steam when none did, so call this before any other check of a new file.
         /// </summary>
         public static bool IsSupportedBuild(byte[] file, IList<PatchDoc> fixes)
         {
             if (fixes.Count == 0) return false;
+            for (int b = 0; b < fixes[0].builds.Count; b++)
+            {
+                UseBuild(fixes, b);
+                if (MatchesBuild(file, fixes)) return true;
+            }
+            UseBuild(fixes, 0);
+            return false;
+        }
+
+        static void UseBuild(IList<PatchDoc> fixes, int b)
+        {
+            foreach (var f in fixes)
+            {
+                var v = f.builds[b];
+                f.edits = v.edits; f.sha256_original = v.sha256_original; f.game_build = v.game_build;
+            }
+        }
+
+        static bool MatchesBuild(byte[] file, IList<PatchDoc> fixes)
+        {
             foreach (var f in fixes)
             {
                 var st = GetState(file, f);

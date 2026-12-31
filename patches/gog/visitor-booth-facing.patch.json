@@ -1,0 +1,32 @@
+{
+    "id": "visitor-booth-facing",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A500",
+            "offset": 14166784,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "33D2817B4018010000750E817B58000080BF7505BA01000000488BCBFF5068E9AC138FFF",
+            "note": "pairing check: ask for the slot the prisoner will use (1 for a booth facing up)",
+            "steam_va": "0x140E89500"
+        },
+        {
+            "va": "0x14073B8C8",
+            "offset": 7580872,
+            "expect": "33D2488BCBFF5068",
+            "replace": "E933EC7000909090",
+            "note": "VisitationSystem pairing check: slot choice routed through the stub",
+            "steam_va": "0x14075E698"
+        },
+        {
+            "va": "0x140E4C350",
+            "offset": 14174544,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C76697369746F722D626F6F74682D666163696E673D6669787C",
+            "note": "TyrsPatch registry slot 15: |visitor-booth-facing=fix|",
+            "steam_va": "0x140E8B350"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "id": "gang-handoff",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1405BA94F",
+            "offset": 6004047,
+            "expect": "0F84A0020000",
+            "replace": "0F8487020000",
+            "note": "guard routine: unresolvable gang member clears the slot",
+            "steam_va": "0x1405DD8DF"
+        },
+        {
+            "va": "0x1405BA96F",
+            "offset": 6004079,
+            "expect": "0F8880020000",
+            "replace": "0F8895348900",
+            "note": "guard routine: regime fail (idx<0) -> stub A",
+            "steam_va": "0x1405DD8FF"
+        },
+        {
+            "va": "0x1405BA97C",
+            "offset": 6004092,
+            "expect": "0F8D73020000",
+            "replace": "0F8D88348900",
+            "note": "guard routine: regime fail (idx>=n) -> stub A",
+            "steam_va": "0x1405DD90C"
+        },
+        {
+            "va": "0x1405BA99B",
+            "offset": 6004123,
+            "expect": "0F8554020000",
+            "replace": "0F8569348900",
+            "note": "guard routine: regime fail (type) -> stub A",
+            "steam_va": "0x1405DD92B"
+        },
+        {
+            "va": "0x14068BD29",
+            "offset": 6861097,
+            "expect": "83F80A750A",
+            "replace": "E9F6207C00",
+            "note": "prisoner update: state-10 validity -> stub B",
+            "steam_va": "0x1406AEC19"
+        },
+        {
+            "va": "0x1404D45D9",
+            "offset": 5061081,
+            "expect": "0F85A3000000",
+            "replace": "0F8512999700",
+            "note": "system update: guard set -> stub C (resolve check)",
+            "steam_va": "0x1404F7609"
+        },
+        {
+            "va": "0x140E4DE0A",
+            "offset": 14181386,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "83BB2C0A00000A0F85DECD76FFE9B8CD76FF",
+            "note": "stub A: regime abort",
+            "steam_va": "0x140A44260"
+        },
+        {
+            "va": "0x140E4DE24",
+            "offset": 14181412,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "83F80A0F850BDF83FF488B058CCBECFF488B8078010000488D882C230000488D9338000000E8428D37FF84C00F8486000000488B0563CBECFF488B8878010000488D9124230000E860A194FF4885C00F8463000000488B0540CBECFF488B807801000080B8DC050000000F853B00000048638B340A000085C90F88390000003B88F40500000F8D2D000000488B80E8050000488B04C88B406083F8010F840900000083F8070F850D000000BA0A000000488BCBE957DE83FF488BCBE82CDF83FFE9CEDE83FF",
+            "note": "stub B: prisoner self-heal",
+            "steam_va": "0x140A4427A"
+        },
+        {
+            "va": "0x140E4DEF1",
+            "offset": 14181617,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "488B0DC8CAECFF488B8978010000488D9384010000E8C5A094FF4885C00F856E6768FF488B0DA5CAECFF488B8978010000488D938C010000E8A2A094FF4885C00F841500000083B82C0A00000A0F8508000000488BC8E8C4DE83FFC78394010000FFFFFFFFC7839801000000000000E97A6668FF",
+            "note": "stub C: stale guard re-pick",
+            "steam_va": "0x140A44347"
+        },
+        {
+            "va": "0x140E4C1D0",
+            "offset": 14174160,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C67616E672D68616E646F66663D6669787C",
+            "note": "TyrsPatch registry slot 7: |gang-handoff=fix|",
+            "steam_va": "0x140E8B1D0"
+        }
+    ]
+}

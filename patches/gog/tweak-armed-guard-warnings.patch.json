@@ -1,0 +1,24 @@
+{
+    "id": "tweak-armed-guard-warnings",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1405B4E5D",
+            "offset": 5980765,
+            "expect": "7415",
+            "replace": "EB15",
+            "note": "guard combat step: skip the multiply of the warning chance by global staff morale (jz -> jmp over it)",
+            "steam_va": "0x1405D7DED"
+        },
+        {
+            "va": "0x140E4C470",
+            "offset": 14174832,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D61726D65642D67756172642D7761726E696E67733D747765616B7C",
+            "note": "TyrsPatch registry slot 21: |tweak-armed-guard-warnings=tweak|",
+            "steam_va": "0x140E8B470"
+        }
+    ]
+}

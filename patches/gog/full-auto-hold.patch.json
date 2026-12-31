@@ -1,0 +1,64 @@
+{
+    "id": "full-auto-hold",
+    "version": "1.2.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4D390",
+            "offset": 14178704,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "8B0C883B0D4324F6FF733A4869C190000000480305E723F6FF8B40602500007E00752483F9207507B800000600EB1883F92D740A83F92E740583F9687509B800003800EB0231C0A9000020007505E98D2C6EFFE97D2C6EFF",
+            "note": "Escape Mode: holding the button fires a FullAuto weapon (the automatic rifles, or Tyrs.WeaponEffects FullAuto)",
+            "steam_va": "0x140E8C390"
+        },
+        {
+            "va": "0x14053005F",
+            "offset": 5436511,
+            "expect": "833C882D750B",
+            "replace": "E92CD3910090",
+            "note": "EscapeMode update: held-button weapon check routed through the stub",
+            "steam_va": "0x14055308F"
+        },
+        {
+            "va": "0x140E4D400",
+            "offset": 14178816,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "80B84D010000000F85303F8FFF80B84A010000000F84F8418FFF8B8FF80200003B0DB623F6FF733A4869C1900000004803055A23F6FF8B40602500007E00752483F9207507B800000600EB1883F92D740A83F92E740583F9687509B800003800EB0231C0A9000020000F85CE3E8FFFE99E418FFF",
+            "note": "Warden mode: holding the button keeps firing a FullAuto weapon",
+            "steam_va": "0x140E8C400"
+        },
+        {
+            "va": "0x140741330",
+            "offset": 7604016,
+            "expect": "80B84D010000000F84D5020000",
+            "replace": "E9CBC070009090909090909090",
+            "note": "warden attack: click check routed through the stub",
+            "steam_va": "0x140764100"
+        },
+        {
+            "va": "0x140E4A8F0",
+            "offset": 14167792,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "80BC2498000000000F855F6C8FFF488B0503FEECFF80B84D010000000F84EC6C8FFFE9166C8FFF",
+            "note": "Warden mode: a held frame outside attack mode leaves without the order-failed sound",
+            "steam_va": "0x140E898F0"
+        },
+        {
+            "va": "0x140741523",
+            "offset": 7604515,
+            "expect": "80BC2498000000007530",
+            "replace": "E9C89370009090909090",
+            "note": "warden attack: zombie test before \"order failed\" routed through the stub",
+            "steam_va": "0x1407642F3"
+        },
+        {
+            "va": "0x140E4C1A0",
+            "offset": 14174112,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C66756C6C2D6175746F2D686F6C643D6669787C",
+            "note": "TyrsPatch registry slot 6: |full-auto-hold=fix|",
+            "steam_va": "0x140E8B1A0"
+        }
+    ]
+}

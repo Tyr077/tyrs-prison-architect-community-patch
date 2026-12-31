@@ -1,0 +1,32 @@
+{
+    "id": "reform-program-places",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4D480",
+            "offset": 14178944,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "448B75608B453485C07E223B053BDBF6FF7D1A48984869C0B8000000480305CDD6F6FF837854007F04448B70244D8BC1488BD5E991EE86FF",
+            "note": "AutoAllocateStudents drop step: a program without Equipment uses its Places, as the refill does",
+            "steam_va": "0x140E8C480"
+        },
+        {
+            "va": "0x1406BC33F",
+            "offset": 7059263,
+            "expect": "448B75604D8BC1488BD5",
+            "replace": "E93C1179009090909090",
+            "note": "FUN_1406DF140 MaxPlaces load routed through the places stub",
+            "steam_va": "0x1406DF22F"
+        },
+        {
+            "va": "0x140E4C5F0",
+            "offset": 14175216,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C7265666F726D2D70726F6772616D2D706C616365733D6669787C",
+            "note": "TyrsPatch registry slot 29: |reform-program-places=fix|",
+            "steam_va": "0x140E8B5F0"
+        }
+    ]
+}

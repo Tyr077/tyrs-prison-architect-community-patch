@@ -1,0 +1,40 @@
+{
+    "id": "assigned-guard-jobs",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140778BD0",
+            "offset": 7831504,
+            "expect": "448B9AC40000004183FBFF741D",
+            "replace": "837A201E7424448B9AC4000000",
+            "note": "PunishPrisoner job creator FUN_14079B940: a WatchOverPrisoner job no longer counts as an existing job on the prisoner",
+            "steam_va": "0x14079B9A0"
+        },
+        {
+            "va": "0x140779130",
+            "offset": 7832880,
+            "expect": "448B9AC40000004183FBFF741D",
+            "replace": "837A201E7424448B9AC4000000",
+            "note": "HealPrisoner job creator FUN_14079BDF0: a WatchOverPrisoner job no longer counts as an existing job on the prisoner",
+            "steam_va": "0x14079BF00"
+        },
+        {
+            "va": "0x1405EFD85",
+            "offset": 6222213,
+            "expect": "7527",
+            "replace": "9090",
+            "note": "misconduct system FUN_140612A00: drop the any-job pre-check; the Punish creator makes the same test without the watch job",
+            "steam_va": "0x140612D15"
+        },
+        {
+            "va": "0x140E4C560",
+            "offset": 14175072,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C61737369676E65642D67756172642D6A6F62733D6669787C",
+            "note": "TyrsPatch registry slot 26: |assigned-guard-jobs=fix|",
+            "steam_va": "0x140E8B560"
+        }
+    ]
+}

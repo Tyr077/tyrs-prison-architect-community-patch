@@ -8,7 +8,7 @@
     <Nullable>disable</Nullable>
     <AssemblyName>TyrsPAPatch</AssemblyName>
     <RootNamespace>PAPatcher</RootNamespace>
-    <Version>1.20.1</Version>
+    <Version>1.21.0</Version>
     <Product>Tyr's Prison Architect Community Patch</Product>
     <AssemblyTitle>Tyr's Prison Architect Community Patch</AssemblyTitle>
     <Description>Applies community bug-fix patches to a locally installed Prison Architect executable.</Description>
@@ -21,6 +21,8 @@
   <ItemGroup>
     <!-- Every *.patch.json in ../patches is embedded and shows up as a fix in the UI. -->
     <EmbeddedResource Include="..\patches\*.patch.json" LogicalName="%(Filename)%(Extension)" />
+    <!-- The same patches with the GOG build's addresses; PatchEngine picks the set that matches the game file. -->
+    <EmbeddedResource Include="..\patches\gog\*.patch.json" LogicalName="gog.%(Filename)%(Extension)" />
     <Reference Include="System.Runtime.Serialization" />
   </ItemGroup>
 

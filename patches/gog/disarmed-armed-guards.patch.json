@@ -1,0 +1,40 @@
+{
+    "id": "disarmed-armed-guards",
+    "version": "1.3.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A7D0",
+            "offset": 14167504,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "488BCF83BFF8020000000F85109376FF32C0C3",
+            "note": "ArmedGuard weapon choice: a guard carrying nothing counts as not drawn (Fists)",
+            "steam_va": "0x140E897D0"
+        },
+        {
+            "va": "0x140513DC3",
+            "offset": 5321155,
+            "expect": "488BCFE825FD0900",
+            "replace": "E8086A9300909090",
+            "note": "GetEquipmentDef: weapon-drawn check for armed guards routed through the stub",
+            "steam_va": "0x140536DF3"
+        },
+        {
+            "va": "0x140465904",
+            "offset": 4607236,
+            "expect": "8B414083F86B740E83F869751A83B97C0B00000375110F57C00F2F81FC0B00000F92C084C07510",
+            "replace": "8379406B740F83794069751B83B97C0B000003751283B9F802000000740983B9FC0B0000007F10",
+            "note": "ArmedGuard fights-with-fists (vtable slot 63): a guard carrying nothing counts as not drawn, so its fists show",
+            "steam_va": "0x1404889C4"
+        },
+        {
+            "va": "0x140E4C110",
+            "offset": 14173968,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C64697361726D65642D61726D65642D6775617264733D6669787C",
+            "note": "TyrsPatch registry slot 3: |disarmed-armed-guards=fix|",
+            "steam_va": "0x140E8B110"
+        }
+    ]
+}

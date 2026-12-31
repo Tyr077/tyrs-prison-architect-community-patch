@@ -108,3 +108,9 @@ take the next free slot.
 Windows Defender once quarantined one patched combination (the 1.8.0 fixes
 without the tweaks) as `Trojan:Win32/Bearfoos.A!ml`. Moving one stub cleared
 it. Patched copies are scanned with Defender before each release.
+
+## GOG build
+
+The GOG patches in `patches/gog/` use the same layout, with the section at
+`0x140E4A000` (raw offset `0xD82600`) instead of `0x140E89000`. One difference:
+the gang-handoff code sits at `+0x3E00..+0x3F4A` there, so keep that range free.

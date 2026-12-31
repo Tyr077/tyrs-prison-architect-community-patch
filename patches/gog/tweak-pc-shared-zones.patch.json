@@ -1,0 +1,40 @@
+{
+    "id": "tweak-pc-shared-zones",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1406EB15B",
+            "offset": 7251291,
+            "expect": "7519",
+            "replace": "EB19",
+            "note": "tile check: skip the \"Protective Custody only in ProtectedOnly sectors\" rule (jnz -> jmp over it)",
+            "steam_va": "0x14070E05B"
+        },
+        {
+            "va": "0x140774A7F",
+            "offset": 7814783,
+            "expect": "750A",
+            "replace": "EB0A",
+            "note": "job finder: skip the same rule for the station sector (jnz -> jmp over it)",
+            "steam_va": "0x14079784F"
+        },
+        {
+            "va": "0x1405248EA",
+            "offset": 5389546,
+            "expect": "7552",
+            "replace": "EB52",
+            "note": "program and job step: skip the same rule for the sector the prisoner stands in (jnz -> jmp over it)",
+            "steam_va": "0x14054791A"
+        },
+        {
+            "va": "0x140E4C500",
+            "offset": 14174976,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D70632D7368617265642D7A6F6E65733D747765616B7C",
+            "note": "TyrsPatch registry slot 24: |tweak-pc-shared-zones=tweak|",
+            "steam_va": "0x140E8B500"
+        }
+    ]
+}

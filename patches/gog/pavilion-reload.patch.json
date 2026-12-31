@@ -1,0 +1,32 @@
+{
+    "id": "pavilion-reload",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A790",
+            "offset": 14167440,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "0F57C00F2F814C03000073264883EC3048894C2420F30F115424280F28CAE81DA56CFF488B4C2420F30F105424284883C4304863414085C0E9EAE66CFF",
+            "note": "loaded entities: run the reload countdown before skipping the rest of the update",
+            "steam_va": "0x140E89790"
+        },
+        {
+            "va": "0x140518EB1",
+            "offset": 5341873,
+            "expect": "4863414085C0",
+            "replace": "E9DA18930090",
+            "note": "FUN_14053BED0 loaded branch routed through the reload stub",
+            "steam_va": "0x14053BEE1"
+        },
+        {
+            "va": "0x140E4C2F0",
+            "offset": 14174448,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C706176696C696F6E2D72656C6F61643D6669787C",
+            "note": "TyrsPatch registry slot 13: |pavilion-reload=fix|",
+            "steam_va": "0x140E8B2F0"
+        }
+    ]
+}

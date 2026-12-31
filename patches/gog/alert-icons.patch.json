@@ -1,0 +1,120 @@
+{
+    "id": "alert-icons",
+    "version": "1.1.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1405DA560",
+            "offset": 6134112,
+            "expect": "4C8BC0488B0556047400488B88900700004A8B0CC1",
+            "replace": "488B0D59047400488B8990070000488B1CC1488BCB",
+            "note": "MarkerIcon::DrawSprite: keep the fetched sprite bank in RBX",
+            "steam_va": "0x1405FD4F0"
+        },
+        {
+            "va": "0x1405DA594",
+            "offset": 6134164,
+            "expect": "498D9E10070000",
+            "replace": "0F1F8000000000",
+            "note": "MarkerIcon::DrawSprite: do not replace RBX with the Objects bank",
+            "steam_va": "0x1405FD524"
+        },
+        {
+            "va": "0x1406AD0F0",
+            "offset": 6997232,
+            "expect": "488B8890070000",
+            "replace": "488B9890070000",
+            "note": "overlay draw: mov rbx,[rax+0x7B0] (bank array) instead of rcx",
+            "steam_va": "0x1406CFFE0"
+        },
+        {
+            "va": "0x1406AD10E",
+            "offset": 6997262,
+            "expect": "488B4908",
+            "replace": "488B4B08",
+            "note": "overlay draw: mov rcx,[rbx+8] (objects_d11_2 bank) for the sprite lookup",
+            "steam_va": "0x1406CFFFE"
+        },
+        {
+            "va": "0x1406AD143",
+            "offset": 6997315,
+            "expect": "66440F6E4828F30F10A178070000660F6E682C0F28C4F30F10917C070000",
+            "replace": "488B5B0866440F6E4828F30F106368660F6E682C0F28C4F30F10536C6690",
+            "note": "overlay draw: rbx = bank; scale pads from [rbx+0x68]/[rbx+0x6C]",
+            "steam_va": "0x1406D0033"
+        },
+        {
+            "va": "0x1406AD16B",
+            "offset": 6997355,
+            "expect": "F30F109970070000F30F108974070000",
+            "replace": "F30F105B60F30F104B64660F1F440000",
+            "note": "overlay draw: cell scale from [rbx+0x60]/[rbx+0x64]",
+            "steam_va": "0x1406D005B"
+        },
+        {
+            "va": "0x14047B9CC",
+            "offset": 4697548,
+            "expect": "488B14C8",
+            "replace": "488B1CC8",
+            "note": "trike rider: mov rbx,[rax+rcx*8] (ObjectDef bank) instead of rdx",
+            "steam_va": "0x14049EA8C"
+        },
+        {
+            "va": "0x14047B9D2",
+            "offset": 4697554,
+            "expect": "488D9710070000",
+            "replace": "488D9F10070000",
+            "note": "trike rider: lea rbx,[rdi+0x730] (Objects bank when the ObjectDef names none) instead of rdx",
+            "steam_va": "0x14049EA92"
+        },
+        {
+            "va": "0x14047B9D9",
+            "offset": 4697561,
+            "expect": "837A143C",
+            "replace": "837B143C",
+            "note": "trike rider: cmp dword [rbx+0x14],0x3C (sprite count) instead of rdx",
+            "steam_va": "0x14049EA99"
+        },
+        {
+            "va": "0x14047B9DF",
+            "offset": 4697567,
+            "expect": "488B4220",
+            "replace": "488B4320",
+            "note": "trike rider: mov rax,[rbx+0x20] (sprite present flags) instead of rdx",
+            "steam_va": "0x14049EA9F"
+        },
+        {
+            "va": "0x14047B9E9",
+            "offset": 4697577,
+            "expect": "488B4218",
+            "replace": "488B4318",
+            "note": "trike rider: mov rax,[rbx+0x18] (sprite array) instead of rdx",
+            "steam_va": "0x14049EAA9"
+        },
+        {
+            "va": "0x14047BA2B",
+            "offset": 4697643,
+            "expect": "488D9F10070000",
+            "replace": "0F1F8000000000",
+            "note": "trike rider: do not replace RBX with the Objects bank",
+            "steam_va": "0x14049EAEB"
+        },
+        {
+            "va": "0x1401FAC67",
+            "offset": 2072679,
+            "expect": "4D8DB710070000",
+            "replace": "4C8BF60F1F4000",
+            "note": "object portrait: mov r14,rsi (the bank the sprite came from) instead of the Objects bank",
+            "steam_va": "0x1401FD7E7"
+        },
+        {
+            "va": "0x140E4C0B0",
+            "offset": 14173872,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C616C6572742D69636F6E733D6669787C",
+            "note": "TyrsPatch registry slot 1: |alert-icons=fix|",
+            "steam_va": "0x140E8B0B0"
+        }
+    ]
+}

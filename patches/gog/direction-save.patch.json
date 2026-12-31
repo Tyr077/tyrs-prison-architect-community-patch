@@ -1,0 +1,24 @@
+{
+    "id": "direction-save",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1401BFDC7",
+            "offset": 1831367,
+            "expect": "C740200300000088582C",
+            "replace": "C7402001000000895824",
+            "note": "DataRegistry::Write: emit byte fields as int nodes so the plain-text save writer keeps them",
+            "steam_va": "0x1401C3C77"
+        },
+        {
+            "va": "0x140E4C0E0",
+            "offset": 14173920,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C646972656374696F6E2D736176653D6669787C",
+            "note": "TyrsPatch registry slot 2: |direction-save=fix|",
+            "steam_va": "0x140E8B0E0"
+        }
+    ]
+}

@@ -1,0 +1,152 @@
+{
+    "id": "available-guards-patrol",
+    "version": "1.1.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140798DFD",
+            "offset": 7963133,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BB360, Guard: a patrolling guard is not counted as available",
+            "steam_va": "0x1407BBBED"
+        },
+        {
+            "va": "0x140798E4B",
+            "offset": 7963211,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BB360, ArmedGuard: a patrolling armed guard is not counted as available",
+            "steam_va": "0x1407BBC3B"
+        },
+        {
+            "va": "0x140799DC1",
+            "offset": 7967169,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BC880, Guard: a patrolling guard is not counted as available",
+            "steam_va": "0x1407BCBB1"
+        },
+        {
+            "va": "0x140799E0F",
+            "offset": 7967247,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BC880, ArmedGuard: a patrolling armed guard is not counted as available",
+            "steam_va": "0x1407BCBFF"
+        },
+        {
+            "va": "0x140E4D610",
+            "offset": 14179344,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "4883EC2848894C2420E8822E6DFF84C0751F488B542420488B0D92D3ECFF488B89780100004881C198430000E85F318FFF4883C428C3",
+            "note": "available counter: incapacitated, or a member of the Warden Mode squad",
+            "steam_va": "0x140E8C610"
+        },
+        {
+            "va": "0x140798E99",
+            "offset": 7963289,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BB360, DogHandler: a patrolling dog handler is not counted as available",
+            "steam_va": "0x1407BBC89"
+        },
+        {
+            "va": "0x140798EEA",
+            "offset": 7963370,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB6E00000000752D",
+            "note": "world update FUN_1407BB360, Sniper: a sniper in a tower is not counted as available",
+            "steam_va": "0x1407BBCDA"
+        },
+        {
+            "va": "0x140798E12",
+            "offset": 7963154,
+            "expect": "E88976D8FF",
+            "replace": "E8F9476B00",
+            "note": "world update FUN_1407BB360, Guard: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BBC02"
+        },
+        {
+            "va": "0x140798E60",
+            "offset": 7963232,
+            "expect": "E83B76D8FF",
+            "replace": "E8AB476B00",
+            "note": "world update FUN_1407BB360, ArmedGuard: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BBC50"
+        },
+        {
+            "va": "0x140798EAE",
+            "offset": 7963310,
+            "expect": "E8ED75D8FF",
+            "replace": "E85D476B00",
+            "note": "world update FUN_1407BB360, DogHandler: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BBC9E"
+        },
+        {
+            "va": "0x140798EFF",
+            "offset": 7963391,
+            "expect": "E89C75D8FF",
+            "replace": "E80C476B00",
+            "note": "world update FUN_1407BB360, Sniper: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BBCEF"
+        },
+        {
+            "va": "0x140799E5D",
+            "offset": 7967325,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB900B000000752D",
+            "note": "world update FUN_1407BC880, DogHandler: a patrolling dog handler is not counted as available",
+            "steam_va": "0x1407BCC4D"
+        },
+        {
+            "va": "0x140799EAE",
+            "offset": 7967406,
+            "expect": "83BB24030000FF7409",
+            "replace": "80BB6E00000000752D",
+            "note": "world update FUN_1407BC880, Sniper: a sniper in a tower is not counted as available",
+            "steam_va": "0x1407BCC9E"
+        },
+        {
+            "va": "0x140799DD6",
+            "offset": 7967190,
+            "expect": "E8C566D8FF",
+            "replace": "E835386B00",
+            "note": "world update FUN_1407BC880, Guard: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BCBC6"
+        },
+        {
+            "va": "0x140799E24",
+            "offset": 7967268,
+            "expect": "E87766D8FF",
+            "replace": "E8E7376B00",
+            "note": "world update FUN_1407BC880, ArmedGuard: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BCC14"
+        },
+        {
+            "va": "0x140799E72",
+            "offset": 7967346,
+            "expect": "E82966D8FF",
+            "replace": "E899376B00",
+            "note": "world update FUN_1407BC880, DogHandler: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BCC62"
+        },
+        {
+            "va": "0x140799EC3",
+            "offset": 7967427,
+            "expect": "E8D865D8FF",
+            "replace": "E848376B00",
+            "note": "world update FUN_1407BC880, Sniper: a warden's squad member is not counted as available",
+            "steam_va": "0x1407BCCB3"
+        },
+        {
+            "va": "0x140E4C5C0",
+            "offset": 14175168,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C617661696C61626C652D6775617264732D706174726F6C3D6669787C",
+            "note": "TyrsPatch registry slot 28: |available-guards-patrol=fix|",
+            "steam_va": "0x140E8B5C0"
+        }
+    ]
+}

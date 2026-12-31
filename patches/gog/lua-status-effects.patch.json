@@ -1,0 +1,32 @@
+{
+    "id": "lua-status-effects",
+    "version": "1.0.1",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4A170",
+            "offset": 14165872,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "48984C6BC0384C03C7F3410F1130488B153B08EDFF488B9278010000488B9280000000498950288BC8BA01000000D3E20F57C00F2FF0770AF7D2219720060000EB060997200600008B972006000048899728060000E9FE0D8CFF",
+            "note": "stub: store the charge, stamp the apply time, set (value > 0) or clear the active bit, mirror the bitset",
+            "steam_va": "0x140E89170"
+        },
+        {
+            "va": "0x14070AFBD",
+            "offset": 7381949,
+            "expect": "4898486BC838F30F113439",
+            "replace": "E9AEF17300660F1F440000",
+            "note": "StatusEffects Lua setter: jump to the stub instead of storing the charge alone",
+            "steam_va": "0x14072DE0D"
+        },
+        {
+            "va": "0x140E4C2C0",
+            "offset": 14174400,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C6C75612D7374617475732D656666656374733D6669787C",
+            "note": "TyrsPatch registry slot 12: |lua-status-effects=fix|",
+            "steam_va": "0x140E8B2C0"
+        }
+    ]
+}
