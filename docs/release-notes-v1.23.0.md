@@ -33,18 +33,18 @@ If Steam or GOG Galaxy verifies or repairs the game files, run the patcher again
 
 ## Checksums (SHA-256)
 
-- `TyrsPAPatch.exe`: `0fa792c88e592bc6b52d08776f2300d2c6e5d2eaaf037e3831f9c993600897af`
+- `TyrsPAPatch.exe`: `cc38a657c715290ab2d9d53594600f680a2e3920effee80c45356491d27ab4de`
 
 Steam `Prison Architect64.exe`:
 
 - Original: `cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9`
-- With the twenty-five core fixes (the default, and `--fixes-only`): `b51c1e8baf4c281188ad537a065fd2d70eac3d30aef27655f419cf2ae81de6ce`
-- With the core fixes and all six tweaks: `05931be8dce5139c72a4f5a0bd4c2cd61700095ffbb74a01f0979244ab27b17a`
-- With everything, including the three experimental modding extensions: `2cf6f456d3ab63ebcbee1eab59c60c6f622bfa1b8d90e41a2982a9c0866df3bf`
+- With the twenty-five core fixes (the default, and `--fixes-only`): `e1720a84bb460514f0a3cf6dd0564205c87bc04a22dca2c930c50cd4ff6c9c8c`
+- With the core fixes and all six tweaks: `8863385c129c6be67cf5f0586ee8b22b4c1a186776d491231cf055fdce7a38f7`
+- With everything, including the three experimental modding extensions: `ea8a4331d5bce3e36045a0be59cdfa4185b1da9a5d849f812cb6cd6b6c936096`
 
 GOG `Prison Architect64.exe`:
 
 - Original: `05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0`
-- With the twenty-five core fixes (the default, and `--fixes-only`): `3b958dff0f4dfd28b7fed54f2f7365c73dd54b98ce1816d25cbc3c6a5842a417`
-- With the core fixes and all six tweaks: `d383dbb3002afa03b0be82aed48d540fc003e68635a8fc3d2ea5409ea759bed8`
-- With everything, including the three experimental modding extensions: `1a9114da34dae51b9d0c94516ae9c0f5abb053b3752924604f6ff271d9e198f4`
+- With the twenty-five core fixes (the default, and `--fixes-only`): `ac48bb3d24cb93648987d37540bd1aa35f21dad57602c1adf7154101318c58e4`
+- With the core fixes and all six tweaks: `d593aad43a9ebe3cd6705fdf19e003fa93db8caf038bd18e470a2d982ea89c0b`
+- With everything, including the three experimental modding extensions: `957188dd726ba3304547838693621e38a48c6e20f2bfda1ca8cbdf7326a851ac`
