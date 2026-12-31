@@ -110,6 +110,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `available-guards-patrol` | fix | [Patrolling guards counted as available](available-guards-patrol.md) |
 | `direction-save` | fix | [Prisoner and staff directions not saved](direction-save.md) |
 | `disarmed-armed-guards` | fix | [Disarmed armed guards can fight](disarmed-armed-guards.md) |
+| `death-row-sector-orders` | fix | [Emergency orders for Death Row sectors](death-row-sector-orders.md) |
 | `escape-freefire-sectors` | fix | [Escape Mode Freefire with per-sector actions](escape-freefire-sectors.md) |
 | `exercise-grading` | fix | [Exercise on equipment counts for grading](exercise-grading.md) |
 | `full-auto-hold` | fix | [Hold to fire automatic weapons](full-auto-hold.md) |

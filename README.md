@@ -133,8 +133,13 @@ game.
   rifles and SMGs firing in Warden Mode and Escape Mode, at zombies too.
   [Details](docs/full-auto-hold.md)
 - **Assigned guards blocking solitary and treatment.** Prisoners with a guard
-  assigned to them are taken to solitary and treated by doctors again.
+  assigned to them are taken to solitary, treated by doctors and carried to a
+  bed when knocked out again.
   [Details](docs/assigned-guard-jobs.md)
+- **Emergency orders for Death Row sectors.** With orders set by sector, the
+  Death Row Only button works for Freefire, Lockdown and Roll Call;
+  before, only ALL Sectors reached Death Row.
+  [Details](docs/death-row-sector-orders.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)

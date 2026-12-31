@@ -1,0 +1,29 @@
+{
+    "id": "death-row-sector-orders",
+    "name": "Emergency orders for Death Row sectors",
+    "version": "1.0.0",
+    "requires": [
+        "code-section",
+        "modapi-core"
+    ],
+    "description": "Freefire, Lockdown and Roll Call set for Death Row sectors only now work there; before, only the All Sectors button reached them.",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final)",
+    "sha256_original": "cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9",
+    "sha256_patched": "f98cd4e818f12a33a436734173c2ab9a02934fa012993edfeb17366225e0d4cc",
+    "edits": [
+        {
+            "va": "0x14029D170",
+            "offset": 2737520,
+            "expect": "83F909774C4863C1488D15812ED6FF8B8C82C4D129004803CAFFE1B802000000C3",
+            "replace": "83F909770E488D050B0000008BC90FB60408C333C0C39002030405070809060A0B",
+            "note": "FUN_14029D170 zone type to sector order slot: Death Row gets its own slot instead of the All Sectors one"
+        },
+        {
+            "va": "0x140E8B650",
+            "offset": 14434896,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C64656174682D726F772D736563746F722D6F72646572733D6669787C",
+            "note": "TyrsPatch registry slot 31: |death-row-sector-orders=fix|"
+        }
+    ]
+}

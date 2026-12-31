@@ -1,0 +1,24 @@
+{
+    "id": "death-row-sector-orders",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x14028AB80",
+            "offset": 2662272,
+            "expect": "83F909774C4863C1488D157154D7FF8B8C82D4AB28004803CAFFE1B802000000C3",
+            "replace": "83F909770E488D050B0000008BC90FB60408C333C0C39002030405070809060A0B",
+            "note": "FUN_14029D170 zone type to sector order slot: Death Row gets its own slot instead of the All Sectors one",
+            "steam_va": "0x14029D170"
+        },
+        {
+            "va": "0x140E4C650",
+            "offset": 14175312,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C64656174682D726F772D736563746F722D6F72646572733D6669787C",
+            "note": "TyrsPatch registry slot 31: |death-row-sector-orders=fix|",
+            "steam_va": "0x140E8B650"
+        }
+    ]
+}
