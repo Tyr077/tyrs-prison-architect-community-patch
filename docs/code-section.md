@@ -104,6 +104,8 @@ take the next free slot.
 | | | 29 | reform-program-places |
 | | | 30 | hand-colours (`hands.colours`) |
 | | | 31 | death-row-sector-orders |
+| | | 32 | callout-headcount |
+| | | 33 | tweak-callout-headcount |
 
 ## Antivirus
 

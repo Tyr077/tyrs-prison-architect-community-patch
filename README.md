@@ -140,6 +140,10 @@ game.
   Death Row Only button works for Freefire, Lockdown and Roll Call;
   before, only ALL Sectors reached Death Row.
   [Details](docs/death-row-sector-orders.md)
+- **Callouts blocked by knocked-out units and hired guards.** Knocked-out riot
+  guards and elite ops no longer stop you from calling more once you dismiss their
+  squad, and your own armed guards no longer stop you from calling Armed Police.
+  Issue #16. [Details](docs/callout-headcount.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)
@@ -195,6 +199,9 @@ in the patcher, or pass `--tweaks` on the command line to turn all of them on.
   armed guard's chance to shout a warning before attacking no longer scales with
   the prison's overall staff morale. A guard whose own needs are neglected still
   attacks without warning. Listed as a fix in the 1.10.0 test build.
+- **Callouts limited only by squad count and money.** Units of an earlier callout
+  that are still on the map, such as a dismissed squad walking out, no longer stop
+  you from calling more. Issue #16.
 - **Protective Custody prisoners work and attend programs in shared sectors.**
   Protective Custody prisoners take jobs and go to classes in Shared sectors and
   in Custom sectors that include Protective Custody, not only in Protective

@@ -108,6 +108,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `alert-icons` | fix | [Alert icons with custom sprite-sheet mods](alert-icons.md) |
 | `assigned-guard-jobs` | fix | [Assigned guards blocking solitary and treatment](assigned-guard-jobs.md) |
 | `available-guards-patrol` | fix | [Patrolling guards counted as available](available-guards-patrol.md) |
+| `callout-headcount` | fix | [Callouts blocked by knocked-out units and hired guards](callout-headcount.md) |
 | `direction-save` | fix | [Prisoner and staff directions not saved](direction-save.md) |
 | `disarmed-armed-guards` | fix | [Disarmed armed guards can fight](disarmed-armed-guards.md) |
 | `death-row-sector-orders` | fix | [Emergency orders for Death Row sectors](death-row-sector-orders.md) |
@@ -130,6 +131,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `weapon-effects` | fix | [Muzzle flash, smoke and buckshot](weapon-effects.md) |
 | `weapon-firerate` | fix | [Ranged weapon fire-rate fix](weapon-firerate.md) |
 | `tweak-armed-guard-warnings` | tweak | [Armed guard warnings ignore overall staff morale](tweaks.md) |
+| `tweak-callout-headcount` | tweak | [Callouts limited only by squad count and money](tweaks.md) |
 | `tweak-no-reoffend-fine` | tweak | [No reoffending fine (Second Chances)](tweaks.md) |
 | `tweak-no-returning-prisoners` | tweak | [No returning prisoners (Second Chances)](tweaks.md) |
 | `tweak-pc-shared-zones` | tweak | [Protective Custody prisoners work and attend programs in shared sectors](tweaks.md) |

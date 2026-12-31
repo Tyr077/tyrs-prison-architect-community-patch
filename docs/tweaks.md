@@ -46,3 +46,14 @@ spend free time in the others. With it, keeping them apart from general
 population is down to your deployment and regimes.
 
 Status: tested in game.
+
+## Callouts limited only by squad count and money (`tweak-callout-headcount`)
+
+You can call another squad whenever the callout's maximum number of squads is
+not reached and you can pay for it. Without the tweak the game also counts units
+of that type still on the map, so a dismissed squad has to leave first.
+
+With it, you can dismiss a squad and call a new one while the old one is still
+walking out.
+
+Status: tested in game with riot police, paramedics and Armed Police.

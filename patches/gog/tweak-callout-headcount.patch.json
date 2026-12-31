@@ -1,0 +1,24 @@
+{
+    "id": "tweak-callout-headcount",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x1405E4D40",
+            "offset": 6177088,
+            "expect": "4C8BCA",
+            "replace": "B001C3",
+            "note": "FUN_140607CD0 (headcount before a callout): always passes",
+            "steam_va": "0x140607CD0"
+        },
+        {
+            "va": "0x140E4C6B0",
+            "offset": 14175408,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D63616C6C6F75742D68656164636F756E743D747765616B7C",
+            "note": "TyrsPatch registry slot 33: |tweak-callout-headcount=tweak|",
+            "steam_va": "0x140E8B6B0"
+        }
+    ]
+}
