@@ -34,7 +34,7 @@ If Steam or GOG Galaxy verifies or repairs the game files, run the patcher again
 
 ## Checksums (SHA-256)
 
-- `TyrsPAPatch.exe`: `PENDING`
+- `TyrsPAPatch.exe`: `390a66bdccc3b20e5fddda25a1164f830b2aefba155bd2ed329028748bdad861`
 
 Steam `Prison Architect64.exe`:
 
