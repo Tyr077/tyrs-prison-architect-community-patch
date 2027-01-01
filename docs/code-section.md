@@ -11,7 +11,7 @@ game file with a smaller section is grown in place, keeping what is in it.
 ## Allocation map
 
 Fixes: data area `+0x000..+0x0FF`, code `+0x100..+0xFFF`, next free code offset `+0xD30`, then the
-second fix code area `+0x3000..+0x3FFF`, next free offset `+0x3930`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
+second fix code area `+0x3000..+0x3FFF`, next free offset `+0x3A50`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
 `+0x1F80`. TyrsPatch core and registry: `+0x2000..+0x2FFF`. Every patch that uses the section must be
 listed here so ranges never overlap. Ranges marked reserved held code or text in an earlier release; they
 stay unused so older installs are still recognised.
@@ -82,6 +82,8 @@ stay unused so older installs are still recognised.
 | `+0x38F0..+0x38FE` | `0x140E8C8F0` | vanilla-hand-colours | hands-up pose colour, 15 bytes |
 | `+0x3900..+0x3907` | `0x140E8C900` | hand-layers | two drawing heights (floats) |
 | `+0x3910..+0x3927` | `0x140E8C910` | hand-layers | held item height stub, 24 bytes |
+| `+0x3930..+0x3953` | `0x140E8C930` | death-row-sector-orders (1.1.0) | label of the Visitor Only button, text |
+| `+0x3960..+0x3A4C` | `0x140E8C960` | death-row-sector-orders (1.1.0) | sector menu: button name, label, lit state and click |
 
 ## Registry slots
 
@@ -113,6 +115,7 @@ take the next free slot.
 | | | 33 | reserved (a withdrawn tweak) |
 | | | 34 | vanilla-hand-colours |
 | | | 35 | hand-layers |
+| | | 36 | mod-prefabs |
 
 ## Antivirus
 

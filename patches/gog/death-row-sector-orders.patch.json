@@ -1,16 +1,151 @@
 {
     "id": "death-row-sector-orders",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
     "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
     "edits": [
         {
             "va": "0x14028AB80",
             "offset": 2662272,
-            "expect": "83F909774C4863C1488D157154D7FF8B8C82D4AB28004803CAFFE1B802000000C3",
-            "replace": "83F909770E488D050B0000008BC90FB60408C333C0C39002030405070809060A0B",
-            "note": "FUN_14029D170 zone type to sector order slot: Death Row gets its own slot instead of the All Sectors one",
-            "steam_va": "0x14029D170"
+            "expect": "83F909774C4863C1488D157154D7FF8B8C82D4AB28004803CAFFE1B802000000C3B8",
+            "replace": "83F90B770E488D050A0000008BC90FBE0408C333C0C302030405070809060A0B000D",
+            "note": "FUN_14029D170 zone type to sector order slot: Death Row and Visitor Only get their own slots instead of the All Sectors one",
+            "steam_va": "0x14029D170",
+            "superseded": [
+                "83F909770E488D050B0000008BC90FB60408C333C0C39002030405070809060A0BB8"
+            ]
+        },
+        {
+            "va": "0x14028AAF0",
+            "offset": 2662128,
+            "expect": "83C1FE83F909774F4863C1488D15FE54D7FF8B8C824CAB28004803CAFFE133C0C3B801000000",
+            "replace": "83F90E770E488D050B0000008BC90FBE0408C383C8FFC3FFFF00010203070405060809FF0B0B",
+            "note": "FUN_14029D0E0 sector order slot to zone type: 13 and menu button 14 are Visitor Only",
+            "steam_va": "0x14029D0E0",
+            "superseded": [
+                "83C1FE83F909774F4863C1488D15FE54D7FF8B8C824CAB28004803CAFFE133C0C3B801000000"
+            ]
+        },
+        {
+            "va": "0x140E4D930",
+            "offset": 14180144,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "696E746572666163656465706C6F796D656E745F76697369746F726F6E6C797A6F6E6500",
+            "note": "data: label of the new menu button",
+            "steam_va": "0x140E8C930",
+            "superseded": [
+                "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+        },
+        {
+            "va": "0x140E4D960",
+            "offset": 14180192,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "4863140683FA0E740848C1E2054903D4C3488D1528F3F6FFC3",
+            "note": "sector menu: name of a button",
+            "steam_va": "0x140E8C960",
+            "superseded": [
+                "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+        },
+        {
+            "va": "0x140E4D980",
+            "offset": 14180224,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "83F90B7505E9FFB543FF83F90E7405E909B643FF41B823000000488D158FFFFFFFE9EEB543FF",
+            "note": "sector menu: label of a button",
+            "steam_va": "0x140E8C980",
+            "superseded": [
+                "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+        },
+        {
+            "va": "0x140E4D9B0",
+            "offset": 14180272,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "83FE0D7D0A440FB6B431C8440000C37409440FB6B1D5440000C3440FB6B1C8440000C3",
+            "note": "sector menu: is this sector on",
+            "steam_va": "0x140E8C9B0",
+            "superseded": [
+                "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+        },
+        {
+            "va": "0x140E4D9E0",
+            "offset": 14180320,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "83FF0E74118D47F4410FB6AC38C8440000E914CD43FF498DB0D544000033ED803E00400F94C54C8BF1488B01FF503884C07521498BCE8B93C000000041B80D000000440FB6CD488B01FF90A0020000E9F8CD43FF40882E488BCBBA0D000000440FB6C5E888CF43FFE9DFCD43FF",
+            "note": "sector menu: click",
+            "steam_va": "0x140E8C9E0",
+            "superseded": [
+                "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+        },
+        {
+            "va": "0x140288E41",
+            "offset": 2654785,
+            "expect": "83FB0E",
+            "replace": "83FB0F",
+            "note": "FUN_14029B3B0: 15 buttons instead of 14",
+            "steam_va": "0x14029B431",
+            "superseded": [
+                "83FB0E"
+            ]
+        },
+        {
+            "va": "0x140288F27",
+            "offset": 2655015,
+            "expect": "4863140648C1E2054903D4",
+            "replace": "E8344ABC00909090909090",
+            "note": "FUN_14029B3B0: button name",
+            "steam_va": "0x14029B517",
+            "superseded": [
+                "4863140648C1E2054903D4"
+            ]
+        },
+        {
+            "va": "0x140288F84",
+            "offset": 2655108,
+            "expect": "83F90B7514",
+            "replace": "E9F749BC00",
+            "note": "FUN_14029B3B0: button label",
+            "steam_va": "0x14029B574",
+            "superseded": [
+                "83F90B7514"
+            ]
+        },
+        {
+            "va": "0x140289B00",
+            "offset": 2658048,
+            "expect": "440FB6B431C8440000",
+            "replace": "E8AB3EBC0090909090",
+            "note": "FUN_14029BFF0: lit when the sector is on",
+            "steam_va": "0x14029C0F0",
+            "superseded": [
+                "440FB6B431C8440000"
+            ]
+        },
+        {
+            "va": "0x14028A32E",
+            "offset": 2660142,
+            "expect": "83F806",
+            "replace": "83F807",
+            "note": "FUN_14029BFF0: coloured square for button 14 too",
+            "steam_va": "0x14029C91E",
+            "superseded": [
+                "83F806"
+            ]
+        },
+        {
+            "va": "0x14028A6FE",
+            "offset": 2661118,
+            "expect": "8D47F4410FB6AC38C8440000",
+            "replace": "E9DD32BC0090909090909090",
+            "note": "FUN_14029CC90: click",
+            "steam_va": "0x14029CCEE",
+            "superseded": [
+                "8D47F4410FB6AC38C8440000"
+            ]
         },
         {
             "va": "0x140E4C650",
@@ -18,7 +153,10 @@
             "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
             "replace": "7C64656174682D726F772D736563746F722D6F72646572733D6669787C",
             "note": "TyrsPatch registry slot 31: |death-row-sector-orders=fix|",
-            "steam_va": "0x140E8B650"
+            "steam_va": "0x140E8B650",
+            "superseded": [
+                ""
+            ]
         }
     ]
 }

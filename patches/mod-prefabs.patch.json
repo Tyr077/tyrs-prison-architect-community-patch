@@ -1,0 +1,36 @@
+{
+    "id": "mod-prefabs",
+    "name": "Mods can replace the game's Quick Build rooms",
+    "version": "1.0.0",
+    "requires": [
+        "code-section",
+        "modapi-core"
+    ],
+    "description": "A mod's prefabs.txt and prefabs_dlc.txt now replace the game's own Quick Build rooms of the same name. When several mods change the same room, the highest in the mod list wins.",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final)",
+    "sha256_original": "cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9",
+    "sha256_patched": "67fbb8a9ed85fd3c8ceccb70f5725b8fd6935f30197ba56024a67b2c6d26d50e",
+    "edits": [
+        {
+            "va": "0x1404BB5A6",
+            "offset": 4958630,
+            "expect": "488B7C24204889BDD00000008BF0488985D80000000F1F440000",
+            "replace": "488B7C24208D7001C1E0054803F8E9680300000F1F8000000000",
+            "note": "prefab files: start at the end of the list, so the game's own file is read first"
+        },
+        {
+            "va": "0x1404BB921",
+            "offset": 4959521,
+            "expect": "4883C720",
+            "replace": "4883C7E0",
+            "note": "prefab files: step towards the top of the mod list"
+        },
+        {
+            "va": "0x140E8B740",
+            "offset": 14435136,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C6D6F642D707265666162733D6669787C",
+            "note": "TyrsPatch registry slot 36: |mod-prefabs=fix|"
+        }
+    ]
+}

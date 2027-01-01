@@ -111,7 +111,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `callout-headcount` | fix | [Callouts limited only by squad count and money](callout-headcount.md) |
 | `direction-save` | fix | [Prisoner and staff directions not saved](direction-save.md) |
 | `disarmed-armed-guards` | fix | [Disarmed armed guards can fight](disarmed-armed-guards.md) |
-| `death-row-sector-orders` | fix | [Emergency orders for Death Row sectors](death-row-sector-orders.md) |
+| `death-row-sector-orders` | fix | [Emergency orders for Death Row and Visitor Only sectors](death-row-sector-orders.md) |
 | `escape-freefire-sectors` | fix | [Escape Mode Freefire with per-sector actions](escape-freefire-sectors.md) |
 | `exercise-grading` | fix | [Exercise on equipment counts for grading](exercise-grading.md) |
 | `full-auto-hold` | fix | [Hold to fire automatic weapons](full-auto-hold.md) |
@@ -122,6 +122,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `keycard-door-path-cost` | fix | [Staff detour around keycard doors](keycard-door-path-cost.md) |
 | `keycard-door-released-prisoners` | fix | [Released prisoners stuck behind revoked keycard doors](keycard-door-released-prisoners.md) |
 | `lua-status-effects` | fix | [Lua StatusEffects assignment](lua-status-effects.md) |
+| `mod-prefabs` | fix | [Mods can replace the game's Quick Build rooms](mod-prefabs.md) |
 | `pavilion-reload` | fix | [Armed guards reload in pavilions](pavilion-reload.md) |
 | `reform-program-places` | fix | [Reform programs without equipment restart every session](reform-program-places.md) |
 | `shop-front` | fix | [Shops usable from outside the shop](shop-front.md) |

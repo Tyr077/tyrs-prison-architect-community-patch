@@ -136,10 +136,10 @@ game.
   assigned to them are taken to solitary, treated by doctors and carried to a
   bed when knocked out again.
   [Details](docs/assigned-guard-jobs.md)
-- **Emergency orders for Death Row sectors.** With orders set by sector, the
-  Death Row Only button works for Freefire, Lockdown and Roll Call;
-  before, only ALL Sectors reached Death Row.
-  [Details](docs/death-row-sector-orders.md)
+- **Emergency orders for Death Row and Visitor Only sectors.** With orders set by
+  sector, the Death Row Only button works for Freefire, Lockdown and Roll Call, and
+  every sector menu has a Visitor Only button. Before, only ALL Sectors reached
+  them. Issues #13 and #14. [Details](docs/death-row-sector-orders.md)
 - **Callouts limited only by squad count and money.** Dismissed or knocked-out
   squads, your own armed guards and other callouts with the same units, such as
   those from mods, no longer stop you from calling more. Issue #16.
@@ -151,6 +151,9 @@ game.
 - **Hands drawn behind vests and held items.** Fists show in front of stab vests and
   backpack straps, and hands in front of the item they hold.
   [Details](docs/hand-layers.md)
+- **Mods can replace the game's Quick Build rooms (mods).** Rooms in a mod's
+  `prefabs.txt` and `prefabs_dlc.txt` replace the game's rooms of the same name.
+  Issue #17. [Details](docs/mod-prefabs.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)

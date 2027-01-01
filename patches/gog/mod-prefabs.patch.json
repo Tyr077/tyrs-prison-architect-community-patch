@@ -1,0 +1,32 @@
+{
+    "id": "mod-prefabs",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140498546",
+            "offset": 4815174,
+            "expect": "488B7C24204889BDD00000008BF0488985D80000000F1F440000",
+            "replace": "488B7C24208D7001C1E0054803F8E9680300000F1F8000000000",
+            "note": "prefab files: start at the end of the list, so the game's own file is read first",
+            "steam_va": "0x1404BB5A6"
+        },
+        {
+            "va": "0x1404988C1",
+            "offset": 4816065,
+            "expect": "4883C720",
+            "replace": "4883C7E0",
+            "note": "prefab files: step towards the top of the mod list",
+            "steam_va": "0x1404BB921"
+        },
+        {
+            "va": "0x140E4C740",
+            "offset": 14175552,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C6D6F642D707265666162733D6669787C",
+            "note": "TyrsPatch registry slot 36: |mod-prefabs=fix|",
+            "steam_va": "0x140E8B740"
+        }
+    ]
+}
