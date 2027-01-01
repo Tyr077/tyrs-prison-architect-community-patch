@@ -126,6 +126,8 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `pavilion-reload` | fix | [Armed guards reload in pavilions](pavilion-reload.md) |
 | `reform-program-places` | fix | [Reform programs without equipment restart every session](reform-program-places.md) |
 | `sector-bangup` | fix | [Bangup by sector lets prisoners out for visits](sector-bangup.md) |
+| `mixed-sector-capacity` | fix | [Cells in mixed sectors count for who lives there](mixed-sector-capacity.md) |
+| `season-weather` | fix | [Weather follows a season changed by a mod](season-weather.md) |
 | `shop-front` | fix | [Shops usable from outside the shop](shop-front.md) |
 | `vanilla-hand-colours` | fix | [Hand colours that match the character](vanilla-hand-colours.md) |
 | `visitor-booth-facing` | fix | [Visitor booths facing up](visitor-booth-facing.md) |
@@ -138,6 +140,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `tweak-no-reoffend-fine` | tweak | [No reoffending fine (Second Chances)](tweaks.md) |
 | `tweak-no-returning-prisoners` | tweak | [No returning prisoners (Second Chances)](tweaks.md) |
 | `tweak-pc-shared-zones` | tweak | [Protective Custody prisoners work and attend programs in shared sectors](tweaks.md) |
+| `tweak-strict-regimes` | tweak | [Strict Eat, Shower and Yard regimes](tweaks.md) |
 | `tweak-staff-death-morale-decay` | tweak | [Staff death morale penalty fades](tweaks.md) |
 
 Tweaks are off unless the player ticks them, so `Has` is often `false` for

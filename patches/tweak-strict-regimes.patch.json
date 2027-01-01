@@ -1,0 +1,72 @@
+{
+    "id": "tweak-strict-regimes",
+    "name": "Strict Eat, Shower and Yard regimes",
+    "version": "1.0.0",
+    "optional": true,
+    "requires": [
+        "code-section",
+        "modapi-core"
+    ],
+    "description": "Prisoners stay in the canteen, shower or yard for the whole Eat, Shower or Yard regime, as in the 2018 version. Without this they can go anywhere once they have eaten, showered or exercised.",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final)",
+    "sha256_original": "cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9",
+    "sha256_patched": "910134bac35eb56321c2b9439765d2e17deb4c8f11156a75ef1cc57529496924",
+    "edits": [
+        {
+            "va": "0x140E8CC50",
+            "offset": 14440528,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "48638F340A0000498B8298010000488B80E8050000488B04C8837860030F8486C581FF83BFD40D000006E956C581FF",
+            "note": "Shower: no early end, Shower/Lockup unchanged"
+        },
+        {
+            "va": "0x140639638",
+            "offset": 6523448,
+            "expect": "7526",
+            "replace": "EB26",
+            "note": "FUN_1406390E0 Eat: also for who ate already"
+        },
+        {
+            "va": "0x140639698",
+            "offset": 6523544,
+            "expect": "7510",
+            "replace": "EB10",
+            "note": "FUN_1406390E0 Shower: also for who is clean"
+        },
+        {
+            "va": "0x1406396B0",
+            "offset": 6523568,
+            "expect": "751B",
+            "replace": "EB1B",
+            "note": "FUN_1406390E0 Yard: also for who exercised"
+        },
+        {
+            "va": "0x1406A91CE",
+            "offset": 6981070,
+            "expect": "83BFD40D000006",
+            "replace": "E97D3A7E009090",
+            "note": "FUN_1406A9100 Shower"
+        },
+        {
+            "va": "0x1406A9273",
+            "offset": 6981235,
+            "expect": "83BF",
+            "replace": "EB22",
+            "note": "FUN_1406A9100 Yard: also for who exercised"
+        },
+        {
+            "va": "0x1406A932E",
+            "offset": 6981422,
+            "expect": "7668",
+            "replace": "9090",
+            "note": "FUN_1406A9100 Eat: also for who ate already"
+        },
+        {
+            "va": "0x140E8B800",
+            "offset": 14435328,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D7374726963742D726567696D65733D747765616B7C",
+            "note": "TyrsPatch registry slot 40: |tweak-strict-regimes=tweak|"
+        }
+    ]
+}

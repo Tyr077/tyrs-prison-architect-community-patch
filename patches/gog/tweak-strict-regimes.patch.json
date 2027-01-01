@@ -1,0 +1,72 @@
+{
+    "id": "tweak-strict-regimes",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4DC50",
+            "offset": 14180944,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "48638F340A0000498B8278010000488B80E8050000488B04C8837860030F84968683FF83BFD40D000006E9668683FF",
+            "note": "Shower: no early end, Shower/Lockup unchanged",
+            "steam_va": "0x140E8CC50"
+        },
+        {
+            "va": "0x1406166A8",
+            "offset": 6380200,
+            "expect": "7526",
+            "replace": "EB26",
+            "note": "FUN_1406390E0 Eat: also for who ate already",
+            "steam_va": "0x140639638"
+        },
+        {
+            "va": "0x140616708",
+            "offset": 6380296,
+            "expect": "7510",
+            "replace": "EB10",
+            "note": "FUN_1406390E0 Shower: also for who is clean",
+            "steam_va": "0x140639698"
+        },
+        {
+            "va": "0x140616720",
+            "offset": 6380320,
+            "expect": "751B",
+            "replace": "EB1B",
+            "note": "FUN_1406390E0 Yard: also for who exercised",
+            "steam_va": "0x1406396B0"
+        },
+        {
+            "va": "0x1406862DE",
+            "offset": 6837982,
+            "expect": "83BFD40D000006",
+            "replace": "E96D797C009090",
+            "note": "FUN_1406A9100 Shower",
+            "steam_va": "0x1406A91CE"
+        },
+        {
+            "va": "0x140686383",
+            "offset": 6838147,
+            "expect": "83BF",
+            "replace": "EB22",
+            "note": "FUN_1406A9100 Yard: also for who exercised",
+            "steam_va": "0x1406A9273"
+        },
+        {
+            "va": "0x14068643E",
+            "offset": 6838334,
+            "expect": "7668",
+            "replace": "9090",
+            "note": "FUN_1406A9100 Eat: also for who ate already",
+            "steam_va": "0x1406A932E"
+        },
+        {
+            "va": "0x140E4C800",
+            "offset": 14175744,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C747765616B2D7374726963742D726567696D65733D747765616B7C",
+            "note": "TyrsPatch registry slot 40: |tweak-strict-regimes=tweak|",
+            "steam_va": "0x140E8B800"
+        }
+    ]
+}

@@ -157,6 +157,11 @@ game.
 - **Bangup by sector lets prisoners out for visits.** Prisoners in a sector under
   Bangup stay in instead of leaving for visits, also after loading a save. Issue
   #13. [Details](docs/sector-bangup.md)
+- **Cells in mixed sectors count for who lives there.** In sectors for several
+  security levels, Fill Capacity no longer leaves cells empty because they were
+  divided evenly between the levels. Issue #9. [Details](docs/mixed-sector-capacity.md)
+- **Weather follows a season changed by a mod.** Perfect Storm weather planned for
+  the old season is replaced. Issue #11. [Details](docs/season-weather.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)
@@ -216,6 +221,8 @@ in the patcher, or pass `--tweaks` on the command line to turn all of them on.
   Protective Custody prisoners take jobs and go to classes in Shared sectors and
   in Custom sectors that include Protective Custody, not only in Protective
   Custody Only sectors.
+- **Strict Eat, Shower and Yard regimes.** Prisoners stay in the canteen, shower
+  or yard for the whole regime, as in the 2018 version. Issue #6.
 
 ## Known issues
 

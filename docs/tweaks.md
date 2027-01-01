@@ -46,3 +46,14 @@ spend free time in the others. With it, keeping them apart from general
 population is down to your deployment and regimes.
 
 Status: tested in game.
+
+## Strict Eat, Shower and Yard regimes (`tweak-strict-regimes`)
+
+Prisoners stay in the canteen, shower or yard for the whole Eat, Shower or Yard
+regime, as in the 2018 version. Without the tweak they can go anywhere once they
+have eaten, showered or exercised. Eat/Lockup and Shower/Lockup are unchanged.
+
+If prisoners have no yard they can reach, they spend Yard in their cell. The
+regime tooltips in the game still describe the normal behaviour. Issue #6.
+
+Status: tested in game.

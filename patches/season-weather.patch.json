@@ -1,0 +1,43 @@
+{
+    "id": "season-weather",
+    "name": "Weather follows a season changed by a mod",
+    "version": "1.0.0",
+    "requires": [
+        "code-section",
+        "modapi-core"
+    ],
+    "description": "When a mod changes World.StartingSeason, Perfect Storm weather and calamities already planned for the old season are replaced with ones for the new season.",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final)",
+    "sha256_original": "cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9",
+    "sha256_patched": "d48d706e80f993ed776ef6d01de68d82e01ee0619ce0faa0bd59ed9a7a10ada8",
+    "edits": [
+        {
+            "va": "0x140E89EA0",
+            "offset": 14428832,
+            "expect": "CCCCCCCCCCCCCCCC",
+            "replace": "176CC1166CC1463F",
+            "note": "data: minutes to days"
+        },
+        {
+            "va": "0x140E89EC0",
+            "offset": 14428864,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "5356575541564883EC20488BD9488B052CDAECFF488BA89801000033F6483B73400F8393000000488B43384803C6488B4B3048FFC94823C1488B4B28488B3CC1448B37F30F5A470CB9010000000F57C9F20F2AC9F20F5CC1E86F000000413BC67450F30F5A470CF20F58C1E85C000000413BC6743D4885F67523F20F108580000000E845000000413BC674264889733889B3640200004088B36802000048897340C6836902000001488BCBE840C58FFFEB0848FFC6E963FFFFFF488BCB4883C420415E5D5F5E5BE964C88FFFF20F59050CFFFFFFF20F2CC0FFC0B90700000099F7F903854046000083E003C3",
+            "note": "Perfect Storm: plans again when the season no longer fits"
+        },
+        {
+            "va": "0x14078551F",
+            "offset": 7883039,
+            "expect": "E8CC120000",
+            "replace": "E89C497000",
+            "note": "FUN_1407854A0: check the planned weather first"
+        },
+        {
+            "va": "0x140E8B7D0",
+            "offset": 14435280,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C736561736F6E2D776561746865723D6669787C",
+            "note": "TyrsPatch registry slot 39: |season-weather=fix|"
+        }
+    ]
+}

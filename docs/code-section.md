@@ -10,8 +10,8 @@ game file with a smaller section is grown in place, keeping what is in it.
 
 ## Allocation map
 
-Fixes: data area `+0x000..+0x0FF`, code `+0x100..+0xFFF`, next free code offset `+0xD30`, then the
-second fix code area `+0x3000..+0x3FFF`, next free offset `+0x3C50`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
+Fixes: data area `+0x000..+0x0FF`, code `+0x100..+0xFFF`, next free code offset `+0xFB0`, then the
+second fix code area `+0x3000..+0x3FFF`, next free offset `+0x3C80`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
 `+0x1F80`. TyrsPatch core and registry: `+0x2000..+0x2FFF`. Every patch that uses the section must be
 listed here so ranges never overlap. Ranges marked reserved held code or text in an earlier release; they
 stay unused so older installs are still recognised.
@@ -51,6 +51,9 @@ stay unused so older installs are still recognised.
 | `+0xCA0..+0xD0D` | `0x140E89CA0` | visitor-spawn-tables (1.1.0) | table-list rotation stub, 110 bytes |
 | `+0xD10..+0xD2A` | `0x140E89D10` | visitor-no-family | pairing prisoner-test stub, 27 bytes |
 | `+0x1000..+0x107F` | `0x140E8A000` | modapi-core 1.0.0 | Lua text, part 1; moved to `+0x2000` in 2.0.0, reserved |
+| `+0xD30..+0xE96` | `0x140E89D30` | mixed-sector-capacity | cells of a mixed sector per level, 359 bytes |
+| `+0xEA0..+0xEA7` | `0x140E89EA0` | season-weather | double 1/1440 |
+| `+0xEC0..+0xFAB` | `0x140E89EC0` | season-weather | Perfect Storm weather queue check, 236 bytes |
 | `+0x1080..+0x127F` | `0x140E8A080` | modapi-core 1.0.0 registry | 8 slots of `0x40`; slot 0 was status-effects-entities 1.0.0; reserved |
 | `+0x1280..+0x1303` | `0x140E8A280` | modapi-core 1.0.0 | Lua text, part 2; reserved |
 | `+0x1400..+0x1544` | `0x140E8A400` | status-effects-entities | RegisterLua stub, string helper, entity test for GiveStatusEffect (`+0x1520`) |
@@ -86,6 +89,7 @@ stay unused so older installs are still recognised.
 | `+0x3960..+0x3A4C` | `0x140E8C960` | death-row-sector-orders (1.1.0) | sector menu: button name, label, lit state and click |
 | `+0x3A50..+0x3A5B` | `0x140E8CA50` | sector-bangup | counter and prisoner category table |
 | `+0x3A60..+0x3C4A` | `0x140E8CA60` | sector-bangup | marking prisoners, ending visits, choosing a prisoner for a visitor |
+| `+0x3C50..+0x3C7E` | `0x140E8CC50` | tweak-strict-regimes | Shower regime stub, 47 bytes |
 
 ## Registry slots
 
@@ -119,6 +123,9 @@ take the next free slot.
 | | | 35 | hand-layers |
 | | | 36 | mod-prefabs |
 | | | 37 | sector-bangup |
+| | | 38 | mixed-sector-capacity |
+| | | 39 | season-weather |
+| | | 40 | tweak-strict-regimes |
 
 ## Antivirus
 
