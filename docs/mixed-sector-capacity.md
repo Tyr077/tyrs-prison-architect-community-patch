@@ -23,5 +23,5 @@ counts 19 cells for Max and 1 for SuperMax, not 10 and 10.
 ## Status
 
 Tested in game in a player's prison with 172 cells for Min and Med, and intake
-set to Med only. After 50 Min prisoners left, no Med prisoners arrived in two
-days without the fix. With it, 29 arrived at the next intake.
+set to Med only. After 50 Min prisoners left, nobody arrived at the next intake
+without the fix. With it, 29 prisoners arrived.
