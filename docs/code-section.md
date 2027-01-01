@@ -11,7 +11,7 @@ game file with a smaller section is grown in place, keeping what is in it.
 ## Allocation map
 
 Fixes: data area `+0x000..+0x0FF`, code `+0x100..+0xFFF`, next free code offset `+0xD30`, then the
-second fix code area `+0x3000..+0x3FFF`, next free offset `+0x36A0`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
+second fix code area `+0x3000..+0x3FFF`, next free offset `+0x3930`. Modding extensions: `+0x1000..+0x1FFF`, next free offset
 `+0x1F80`. TyrsPatch core and registry: `+0x2000..+0x2FFF`. Every patch that uses the section must be
 listed here so ranges never overlap. Ranges marked reserved held code or text in an earlier release; they
 stay unused so older installs are still recognised.
@@ -77,6 +77,11 @@ stay unused so older installs are still recognised.
 | `+0x34C0..+0x360A` | `0x140E8C4C0` | gunfire-surrender (1.1.0) | area surrender stub with the shooter check, 331 bytes (4.0f constant at the end) |
 | `+0x3650..+0x369D` | `0x140E8C650` | assigned-guard-jobs (1.1.0) | job on an object, not counting a guard's watch, 78 bytes |
 | `+0x3610..+0x3645` | `0x140E8C610` | available-guards-patrol (1.1.0) | available counter: incapacitated or in the Warden Mode squad, 54 bytes |
+| `+0x36A0..+0x3817` | `0x140E8C6A0` | vanilla-hand-colours | sprite and hand colour pairs, 376 bytes |
+| `+0x3820..+0x38E2` | `0x140E8C820` | vanilla-hand-colours | body sprite to hand colour lookup, 195 bytes |
+| `+0x38F0..+0x38FE` | `0x140E8C8F0` | vanilla-hand-colours | hands-up pose colour, 15 bytes |
+| `+0x3900..+0x3907` | `0x140E8C900` | hand-layers | two drawing heights (floats) |
+| `+0x3910..+0x3927` | `0x140E8C910` | hand-layers | held item height stub, 24 bytes |
 
 ## Registry slots
 
@@ -106,6 +111,8 @@ take the next free slot.
 | | | 31 | death-row-sector-orders |
 | | | 32 | callout-headcount |
 | | | 33 | reserved (a withdrawn tweak) |
+| | | 34 | vanilla-hand-colours |
+| | | 35 | hand-layers |
 
 ## Antivirus
 

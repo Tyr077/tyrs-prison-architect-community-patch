@@ -18,6 +18,6 @@ The game now looks up Death Row's own setting instead of the one behind the
 
 Freefire tested in game: with only Death Row chosen, an armed guard in a Death
 Row sector was not on Freefire without the fix and was with it. **ALL Sectors**
-still works, and choosing another sector does not affect Death Row. Lockdown and
-Roll Call use the same lookup and have not been tested one by one. Bangup works
-differently and is not changed.
+still works, and choosing another sector does not affect Death Row. Lockdown,
+Freefire and Roll Call were also tested in all sectors by Ozoneraxi, with no
+problems found. Bangup works differently and is not changed.

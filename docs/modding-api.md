@@ -117,6 +117,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `full-auto-hold` | fix | [Hold to fire automatic weapons](full-auto-hold.md) |
 | `gang-handoff` | fix | [Gang contraband hand-off fix](gang-handoff.md) |
 | `gunfire-surrender` | fix | [Prisoners near gunfire surrender](gunfire-surrender.md) |
+| `hand-layers` | fix | [Hands drawn behind vests and held items](hand-layers.md) |
 | `intake-route-categories` | fix | [Intake routes that accept only some categories](intake-route-categories.md) |
 | `keycard-door-path-cost` | fix | [Staff detour around keycard doors](keycard-door-path-cost.md) |
 | `keycard-door-released-prisoners` | fix | [Released prisoners stuck behind revoked keycard doors](keycard-door-released-prisoners.md) |
@@ -124,6 +125,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `pavilion-reload` | fix | [Armed guards reload in pavilions](pavilion-reload.md) |
 | `reform-program-places` | fix | [Reform programs without equipment restart every session](reform-program-places.md) |
 | `shop-front` | fix | [Shops usable from outside the shop](shop-front.md) |
+| `vanilla-hand-colours` | fix | [Hand colours that match the character](vanilla-hand-colours.md) |
 | `visitor-booth-facing` | fix | [Visitor booths facing up](visitor-booth-facing.md) |
 | `visitor-door-access` | fix | [Visitors and civilians stuck at visitor doors](visitor-door-access.md) |
 | `visitor-no-family` | fix | [Visitors wasted on prisoners with no family](visitor-no-family.md) |

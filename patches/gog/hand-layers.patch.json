@@ -1,0 +1,48 @@
+{
+    "id": "hand-layers",
+    "version": "1.0.0",
+    "game_build": "Prison Architect 64-bit, Sunset Update (final), GOG",
+    "sha256_original": "05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0",
+    "edits": [
+        {
+            "va": "0x140E4D900",
+            "offset": 14180096,
+            "expect": "CCCCCCCCCCCCCCCC",
+            "replace": "3480B739ACC5A737",
+            "note": "data: two heights, 0.00035 and 0.00002",
+            "steam_va": "0x140E8C900"
+        },
+        {
+            "va": "0x140E4D910",
+            "offset": 14180112,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "F30F104208F30F5C05E7FFFFFFF30F114208F30F104348C3",
+            "note": "held item: a little lower than the hand",
+            "steam_va": "0x140E8C910"
+        },
+        {
+            "va": "0x140416813",
+            "offset": 4283411,
+            "expect": "F30F580D49936D00",
+            "replace": "F30F580DE570A300",
+            "note": "FUN_14042AC90: hands and held item above the vest and backpack",
+            "steam_va": "0x14042DD13"
+        },
+        {
+            "va": "0x14040DF45",
+            "offset": 4248389,
+            "expect": "F30F104348",
+            "replace": "E8C6F9A300",
+            "note": "FUN_1404216E0: before the held item draw",
+            "steam_va": "0x140425445"
+        },
+        {
+            "va": "0x140E4C710",
+            "offset": 14175504,
+            "expect": "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+            "replace": "7C68616E642D6C61796572733D6669787C",
+            "note": "TyrsPatch registry slot 35: |hand-layers=fix|",
+            "steam_va": "0x140E8B710"
+        }
+    ]
+}

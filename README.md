@@ -144,6 +144,13 @@ game.
   squads, your own armed guards and other callouts with the same units, such as
   those from mods, no longer stop you from calling more. Issue #16.
   [Details](docs/callout-headcount.md)
+- **Hand colours that match the character.** Elite ops, doctors, farmers, repairmen,
+  plumbers, bounty hunters, spiritual leaders, wardens and others have hands in
+  their own skin colour instead of light ones. Issue #15.
+  [Details](docs/vanilla-hand-colours.md)
+- **Hands drawn behind vests and held items.** Fists show in front of stab vests and
+  backpack straps, and hands in front of the item they hold.
+  [Details](docs/hand-layers.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)

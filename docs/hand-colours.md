@@ -90,7 +90,10 @@ These follow from where the colour is set, read from the game's code:
 
 ## Default colours
 
-The colours the game uses. In the same form, ready to copy:
+The colours the unpatched game uses, in the same form, ready to copy. With the fix
+[Hand colours that match the character](vanilla-hand-colours.md) (on by default),
+characters drawn with the game's own pictures get the skin colour of the picture
+instead where these are wrong.
 
 ```
 BEGIN HandColours
