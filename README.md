@@ -154,6 +154,9 @@ game.
 - **Mods can replace the game's Quick Build rooms (mods).** Rooms in a mod's
   `prefabs.txt` and `prefabs_dlc.txt` replace the game's rooms of the same name.
   Issue #17. [Details](docs/mod-prefabs.md)
+- **Bangup by sector lets prisoners out for visits.** Prisoners in a sector under
+  Bangup stay in instead of leaving for visits, also after loading a save. Issue
+  #13. [Details](docs/sector-bangup.md)
 - **Patrolling guards counted as available.** The top bar's available guards no
   longer include guards, armed guards and dog handlers on patrol, snipers in
   their towers, or the warden's squad in Warden Mode. Issue #7. [Details](docs/available-guards-patrol.md)

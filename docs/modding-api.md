@@ -125,6 +125,7 @@ The id is the patch id from this table. Each page says what the fix changes.
 | `mod-prefabs` | fix | [Mods can replace the game's Quick Build rooms](mod-prefabs.md) |
 | `pavilion-reload` | fix | [Armed guards reload in pavilions](pavilion-reload.md) |
 | `reform-program-places` | fix | [Reform programs without equipment restart every session](reform-program-places.md) |
+| `sector-bangup` | fix | [Bangup by sector lets prisoners out for visits](sector-bangup.md) |
 | `shop-front` | fix | [Shops usable from outside the shop](shop-front.md) |
 | `vanilla-hand-colours` | fix | [Hand colours that match the character](vanilla-hand-colours.md) |
 | `visitor-booth-facing` | fix | [Visitor booths facing up](visitor-booth-facing.md) |

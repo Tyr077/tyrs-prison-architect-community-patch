@@ -24,7 +24,7 @@ With emergency orders set by sector:
 
 - **Death Row:** Freefire tested in game. Lockdown, Freefire and Roll Call were
   also tested in all sectors by Ozoneraxi, with no problems found. Bangup works
-  differently and is not changed for Death Row.
+  differently, see [Bangup by sector](sector-bangup.md).
 - **Visitor Only:** every menu tested in game, with the new button, **ALL
   Sectors** and **Stop ALL**. With only Visitor Only chosen, armed guards there
   were on Freefire, a janitor could not open a door there during Lockdown, and
