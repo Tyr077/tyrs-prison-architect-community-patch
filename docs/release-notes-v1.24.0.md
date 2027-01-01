@@ -33,18 +33,18 @@ If Steam or GOG Galaxy verifies or repairs the game files, run the patcher again
 
 ## Checksums (SHA-256)
 
-- `TyrsPAPatch.exe`: `32bbd158c5bbf7eb2cb8ac4306ef3703f8096b4a15b966ec8d6e00c9266cb02a`
+- `TyrsPAPatch.exe`: `b7aafc16a32f42b9cfdfbd85a5a565c980b4a550f1bdab16dcd1f644e03b6a8f`
 
 Steam `Prison Architect64.exe`:
 
 - Original: `cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9`
-- With the twenty-seven core fixes (the default, and `--fixes-only`): `55b60a7812cc842fb17df5f1dcefeac6f11aa9e97f52b2dd970b719934d301b1`
-- With the core fixes and all five tweaks: `02748016bf8992b1656ca70fbbf57ffa97c75f731f5e94342bb9d76c3a9bc040`
-- With everything, including the three experimental modding extensions: `048ed8436989fd33e1cf9c1ec830ca7032c7140ffcad29e54153cca079074e9d`
+- With the twenty-seven core fixes (the default, and `--fixes-only`): `d4c10cff4b92f78aae7c50b25167af1a886d0aef78f0513fdae54935ab0e0989`
+- With the core fixes and all five tweaks: `136993d75f40fcbd6c7757f56faf2afc476416f27132bf4d32e40abc9222ca08`
+- With everything, including the three experimental modding extensions: `99ec32a5f00194005ac9b2e049d432e9739c67df2dfe08efc07b79aecb59164c`
 
 GOG `Prison Architect64.exe`:
 
 - Original: `05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0`
-- With the twenty-seven core fixes (the default, and `--fixes-only`): `00c8013585072fd429e9c060de46f6bf6c7a06768ff767ba7faf10584b85cf36`
-- With the core fixes and all five tweaks: `ff63ea88d62560daebf86d75dfed2d3649c86aae3b21c8ec8a0a46a93a774b52`
-- With everything, including the three experimental modding extensions: `1dad8065582be270b083b3db1fb7392fa7e206007073e8ee09a21f060999f5c1`
+- With the twenty-seven core fixes (the default, and `--fixes-only`): `0882b881d5a54464debcff73b2ea73b2733fc7755ecf51198f79fcf35a2e5c03`
+- With the core fixes and all five tweaks: `274ebe63aacb7e973cc9f62e8f4614b9aabd9182816fe2bac623d9e85427b926`
+- With everything, including the three experimental modding extensions: `62042dccd3185d51be167babdfb426a0f66a296757b6a5c4b5dd46bf22e44316`
