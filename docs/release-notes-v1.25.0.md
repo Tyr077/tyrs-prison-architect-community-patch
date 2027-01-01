@@ -32,18 +32,18 @@ If Steam or GOG Galaxy verifies or repairs the game files, run the patcher again
 
 ## Checksums (SHA-256)
 
-- `TyrsPAPatch.exe`: `b7aafc16a32f42b9cfdfbd85a5a565c980b4a550f1bdab16dcd1f644e03b6a8f`
+- `TyrsPAPatch.exe`: `555b433c25dc61d8a5de9640bc12fae7f56f606d6902a0845b2855dd814a5b2c`
 
 Steam `Prison Architect64.exe`:
 
 - Original: `cc460fc435f2af4b1165f32cadde62b7943890ec8c9b2994e9f120830b2de1d9`
-- With the twenty-eight core fixes (the default, and `--fixes-only`): `d4c10cff4b92f78aae7c50b25167af1a886d0aef78f0513fdae54935ab0e0989`
-- With the core fixes and all five tweaks: `136993d75f40fcbd6c7757f56faf2afc476416f27132bf4d32e40abc9222ca08`
-- With everything, including the three experimental modding extensions: `99ec32a5f00194005ac9b2e049d432e9739c67df2dfe08efc07b79aecb59164c`
+- With the twenty-eight core fixes (the default, and `--fixes-only`): `52068be55db89d78f0d7534ecdca13e339ff574238f029e0b8e5d2cc3855f4b0`
+- With the core fixes and all five tweaks: `584ee48ae653de93e361d4de10fd8da85b2f9a296d48f61638eca704340199db`
+- With everything, including the three experimental modding extensions: `a05cc7838554b0e4984b8e14dc0537053925bfdb2393fd27f3eba2cab753fa19`
 
 GOG `Prison Architect64.exe`:
 
 - Original: `05d744daf2d7decb8518e9a3bdf7884c2018e1b14ce150f57154495338f177d0`
-- With the twenty-eight core fixes (the default, and `--fixes-only`): `0882b881d5a54464debcff73b2ea73b2733fc7755ecf51198f79fcf35a2e5c03`
-- With the core fixes and all five tweaks: `274ebe63aacb7e973cc9f62e8f4614b9aabd9182816fe2bac623d9e85427b926`
-- With everything, including the three experimental modding extensions: `62042dccd3185d51be167babdfb426a0f66a296757b6a5c4b5dd46bf22e44316`
+- With the twenty-eight core fixes (the default, and `--fixes-only`): `8010bacb07cc48c78767608e90759f0e5b5ba3d32bd9bca559cd07747ebe4fb8`
+- With the core fixes and all five tweaks: `dba077549c3e8d86876db4290f6ab90902d446afd251547e2bbfba28325d42ec`
+- With everything, including the three experimental modding extensions: `dbb92d3d90e0071020007dafc84468b7df74b55812a9e6272fadbfac209a1622`
